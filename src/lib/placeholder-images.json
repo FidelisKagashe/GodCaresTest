@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Hopeful landscape with sunbeams",
+      "imageUrl": "https://picsum.photos/seed/h1/1920/1080",
+      "imageHint": "hopeful landscape"
+    },
+    {
+      "id": "hero-2",
+      "description": "Person reading a bible intently",
+      "imageUrl": "https://picsum.photos/seed/h2/1920/1080",
+      "imageHint": "bible study"
+    },
+    {
+      "id": "hero-3",
+      "description": "People praying together in solidarity",
+      "imageUrl": "https://picsum.photos/seed/h3/1920/1080",
+      "imageHint": "group prayer"
+    },
+    {
+      "id": "service-bible",
+      "description": "An open bible on a wooden table",
+      "imageUrl": "https://picsum.photos/seed/s1/600/400",
+      "imageHint": "open bible"
+    },
+    {
+      "id": "service-prayer",
+      "description": "Two hands held together in prayer",
+      "imageUrl": "https://picsum.photos/seed/s2/600/400",
+      "imageHint": "praying hands"
+    },
+    {
+      "id": "service-news",
+      "description": "A person reading a newspaper or magazine",
+      "imageUrl": "https://picsum.photos/seed/s3/600/400",
+      "imageHint": "reading news"
+    },
+    {
+      "id": "service-donate",
+      "description": "A donation box or hands giving something",
+      "imageUrl": "https://picsum.photos/seed/s4/600/400",
+      "imageHint": "giving donation"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Community service event",
+      "imageUrl": "https://picsum.photos/seed/g1/400/300",
+      "imageHint": "community service"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Church worship service",
+      "imageUrl": "https://picsum.photos/seed/g2/400/300",
+      "imageHint": "church worship"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Youth group studying together",
+      "imageUrl": "https://picsum.photos/seed/g3/400/300",
+      "imageHint": "youth group"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Outdoor gospel meeting",
+      "imageUrl": "https://picsum.photos/seed/g4/400/300",
+      "imageHint": "gospel meeting"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Baptism in a river",
+      "imageUrl": "https://picsum.photos/seed/g5/400/300",
+      "imageHint": "river baptism"
+    },
+    {
+      "id": "lesson-1",
+      "description": "Abstract image representing love",
+      "imageUrl": "https://picsum.photos/seed/l1/200/200",
+      "imageHint": "abstract love"
+    },
+    {
+      "id": "lesson-2",
+      "description": "Ancient road or path",
+      "imageUrl": "https://picsum.photos/seed/l2/200/200",
+      "imageHint": "ancient path"
+    },
+    {
+      "id": "lesson-3",
+      "description": "Person walking in fog or mist",
+      "imageUrl": "https://picsum.photos/seed/l3/200/200",
+      "imageHint": "walking faith"
+    }
+  ]
 }
